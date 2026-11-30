@@ -416,6 +416,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Moab](https://moabcrm.com) - AI sales agents for founders: paste your site, approve drafts by swipe, send from Gmail or LinkedIn.
 
+![github](image/alg_R.png) [mozg-outreach](https://github.com/DoctorMozg/mozg-outreach) - Self-hosted Claude Agent SDK app that finds client companies from a brief, scores them, cites a source for every field, and drafts emails and LinkedIn messages without sending them.
+
 ![github](image/alg_R.png) [sales-outreach-automation-langgraph](https://github.com/kaymen99/sales-outreach-automation-langgraph) - LangGraph-based AI agent pipeline that automates lead research, qualification, and personalized messaging with HubSpot, Airtable, and Google Sheets integrations.
 
 ![web](image/alg_I.png) [SellScale](https://sellscale.com) - AI platform for scaling outbound with automated prospecting and multichannel engagement.
