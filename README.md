@@ -298,6 +298,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Snov.io](https://snov.io) - Email finder and verifier combined with drip campaigns and a lightweight CRM.
 
+![web](image/alg_I.png) [Unlimited Email Verifier](https://unlimitedemailverifier.com) - Checks email lists at a fixed monthly price with no per-check credits, by API, CSV upload, MCP or no-code tools.
+
 ![web](image/alg_I.png) [Voila Norbert](https://www.voilanorbert.com) - Email finder and verifier with LinkedIn profile extraction, enrichment, and sequences.
 
 ![web](image/alg_I.png) [ZeroBounce](https://zerobounce.com) - Email validation and verification API with deliverability scoring and enrichment.
