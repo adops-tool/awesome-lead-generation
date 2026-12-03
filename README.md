@@ -400,6 +400,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [We-Connect](https://we-connect.io) - Cloud LinkedIn automation optimized for steady, low-risk connection and messaging campaigns.
 
+![web](image/alg_I.png) [TeleTraff](https://teletraff.com/en) - Cloud Telegram outreach panel with AI comments, AI-led private chats, DM and group messaging, account warm-up and parsers.
+
 ### Content & Cross-Posting
 
 ![github](image/alg_R.png) [MultiPost-Extension](https://github.com/leaperone/MultiPost-Extension) - Browser extension and RESTful API for one-click content publishing to 10+ social platforms simultaneously without requiring platform API keys.
