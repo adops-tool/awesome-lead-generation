@@ -300,6 +300,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Snov.io](https://snov.io) - Email finder and verifier combined with drip campaigns and a lightweight CRM.
 
+![web](image/alg_I.png) [Tell](https://usetell.dev) - Finds and verifies a work email from a name and company domain, reads the company site for buying signals and writes a first line, by app, API or MCP.
+
 ![web](image/alg_I.png) [Unlimited Email Finder](https://unlimitedemailfinder.com) - Finds work emails from a name and a company domain at one flat monthly price, by API, CSV upload or MCP for ChatGPT and Claude.
 
 ![web](image/alg_I.png) [Unlimited Email Verifier](https://unlimitedemailverifier.com) - Checks email lists at a fixed monthly price with no per-check credits, by API, CSV upload, MCP or no-code tools.
