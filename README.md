@@ -204,6 +204,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [IGDataHub](https://igdatahub.com) - Looks up public Instagram accounts, with engagement rate, top posts and comparison on report pages, for influencer outreach lists.
 
+![web](image/alg_I.png) [Piloterr](https://www.piloterr.com) - Web scraping API with 300+ ready endpoints for sites such as LinkedIn, Crunchbase, Google and Amazon, returning structured JSON; also a remote MCP server.
+
 ![web](image/alg_I.png) [Zyte](https://www.zyte.com) - Scraping APIs and the Scrapy Cloud platform for production-grade web data extraction.
 
 ### Search, Maps, Reviews & Contacts
