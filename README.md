@@ -190,6 +190,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Datacircle](https://datacircle.dev) - We benchmark all the GTM APIs and we put the results on our website.
 
+![web](image/alg_I.png) [Groundsocial](https://groundsocial.dev) - API and remote MCP server for public posts, comments, profiles and search from 77 platforms, including Reddit, X, TikTok, Instagram, YouTube and LinkedIn.
+
 ![github](image/alg_R.png) [maxun](https://github.com/getmaxun/maxun) - Open-source no-code platform that converts websites into structured data APIs using a recorder mode or plain-language descriptions, with scheduling and Google Sheets export.
 
 ![web](image/alg_I.png) [Oxylabs](https://oxylabs.io) - Web scraping APIs (SERP, e-commerce, universal) and proxy infrastructure for large-scale data collection.
