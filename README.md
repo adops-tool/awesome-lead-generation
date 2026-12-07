@@ -536,6 +536,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Drift](https://www.drift.com) - Conversational marketing platform whose chatbots qualify visitors and book meetings in real time.
 
+![web](image/alg_I.png) [Flatzer](https://flatzer.com/en) - AI agent for small businesses that answers website, WhatsApp and Telegram inquiries, qualifies leads and books appointments in the owner's calendar.
+
 ![web](image/alg_I.png) [Intercom](https://www.intercom.com) - Customer messaging platform with the AI chatbot Fin and built-in lead capture.
 
 ![web](image/alg_I.png) [Leadpages](https://www.leadpages.com) - Landing page builder with lead-capture forms, pop-ups, and A/B testing.
