@@ -272,6 +272,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Lusha](https://lusha.com) - Contact and company data with direct dials and a Chrome extension for on-profile enrichment.
 
+![web](image/alg_I.png) [PeopleSearch.im](https://peoplesearch.im) - Plain-English B2B people search with verified work emails, as a web app, REST API, remote MCP server and n8n, Make and Zapier integrations; enriches a CSV of companies or names in one run.
+
 ![web](image/alg_I.png) [Seamless.AI](https://www.seamless.ai) - Real-time B2B contact search engine with emails and direct phone numbers.
 
 ![web](image/alg_I.png) [SignalHire](https://signalhire.com) - People-data platform with emails, phone numbers, and job-change alerts for prospects.
