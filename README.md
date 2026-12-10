@@ -142,7 +142,7 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Career Site Jobs API DACH](https://rapidapi.com/signalkin/api/career-site-jobs-api-dach-tech-jobs-hiring-companies) - API (by me) with open jobs from company career sites in Germany, Austria and Switzerland, plus the companies hiring per country and technology.
 
-![web](image/alg_I.png) [OhSpotted](https://www.ohspotted.com) - Follows public LinkedIn company pages and job posts, reads them once a day and reports each change as a signal, with an API and an MCP server.
+![web](image/alg_I.png) [OhSpotted](https://www.ohspotted.com) - Follows public LinkedIn company pages and job posts, reads them once a day and reports the changes it detects as signals, with an API and an MCP server.
 
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
 
