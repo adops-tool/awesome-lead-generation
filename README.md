@@ -208,6 +208,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Piloterr](https://www.piloterr.com) - Web scraping API with 300+ ready endpoints for sites such as LinkedIn, Crunchbase, Google and Amazon, returning structured JSON; also a remote MCP server.
 
+![web](image/alg_I.png) [SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe) - SovSales Radar — German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth connector (/mcp).
+
 ![web](image/alg_I.png) [Suprsonic](https://suprsonic.ai) - Data API and remote MCP server with one key for Google search and Maps, company enrichment, email verification and tech stacks; also answers SerpApi, People Data Labs, BuiltWith and ZeroBounce client code.
 
 ![web](image/alg_I.png) [Zyte](https://www.zyte.com) - Scraping APIs and the Scrapy Cloud platform for production-grade web data extraction.
