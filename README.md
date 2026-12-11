@@ -260,6 +260,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Apollo](https://apollo.io) - B2B contact database of 275M+ records with built-in email finding, sequencing, and CRM enrichment features.
 
+![web](image/alg_I.png) [B2B Leads Finder](https://apify.com/b2bsearch/b2b-leads-finder) - Apify actor that searches a B2B people database by job title, seniority, industry, company size and location and returns leads with a work email, company data and a profile link; also callable by AI agents over MCP.
+
 ![web](image/alg_I.png) [BatchData](https://batchdata.io) - U.S. real estate data API with property search, owner skip tracing and phone verification, plus a hosted MCP server for AI agents.
 
 ![web](image/alg_I.png) [Clay](https://clay.com) - Data enrichment spreadsheet that pulls from 50+ providers and uses AI to research, score, and build lead lists automatically.
