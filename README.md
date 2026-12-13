@@ -504,6 +504,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [n8n](https://n8n.io) - Fair-code workflow automation platform with native AI capabilities; fully self-hostable.
 
+![web](image/alg_I.png) [Outscore](https://www.getoutscore.com) - Chrome extension that tracks LinkedIn invitations, acceptances and replies, and adds selected people and their conversations to HubSpot.
+
 ![web](image/alg_I.png) [Pipedream](https://pipedream.com) - Developer-friendly integration platform for event-driven lead routing, enrichment, and API workflows.
 
 ![web](image/alg_I.png) [Pipedrive](https://www.pipedrive.com) - Sales-focused CRM with visual pipeline management and activity-based automation.
