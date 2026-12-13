@@ -428,6 +428,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ### Content & Cross-Posting
 
+![web](image/alg_I.png) [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) - Hosted MCP server for reviewing LinkedIn posts and comments, drafting replies for approval, and scheduling approved posts from a connected workspace.
+
 ![github](image/alg_R.png) [MultiPost-Extension](https://github.com/leaperone/MultiPost-Extension) - Browser extension and RESTful API for one-click content publishing to 10+ social platforms simultaneously without requiring platform API keys.
 
 ![web](image/alg_I.png) [Taplio](https://taplio.com) - AI content generation and scheduling for building a personal brand and generating inbound leads on LinkedIn.
