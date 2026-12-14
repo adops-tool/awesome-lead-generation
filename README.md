@@ -260,6 +260,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Apollo](https://apollo.io) - B2B contact database of 275M+ records with built-in email finding, sequencing, and CRM enrichment features.
 
+![github](image/alg_R.png) [B2B Prospect Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/b2b-prospect-research-mcp) - Open-source MCP server for B2B company discovery by ICP, company domain enrichment and business email lookup.
+
 ![web](image/alg_I.png) [BatchData](https://batchdata.io) - U.S. real estate data API with property search, owner skip tracing and phone verification, plus a hosted MCP server for AI agents.
 
 ![web](image/alg_I.png) [Clay](https://clay.com) - Data enrichment spreadsheet that pulls from 50+ providers and uses AI to research, score, and build lead lists automatically.
