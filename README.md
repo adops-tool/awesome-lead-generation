@@ -304,6 +304,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![github](image/alg_R.png) [email-sleuth](https://github.com/buyukakyuz/email-sleuth) - CLI tool that discovers and verifies professional email addresses from a person's name and company domain.
 
+![web](image/alg_I.png) [email-validation.org](https://email-validation.org) - Bulk and API email verification for existing lead lists, with catch-all and disposable flags and a remote MCP server for AI agents.
+
 ![web](image/alg_I.png) [FindMeMail](https://findmemail.io) - Plain-English search across 32k+ companies for verified founder and decision-maker emails.
 
 ![web](image/alg_I.png) [Founder Email Finder](https://apify.com/intropi/company-contacts-tech-lookup) - Apify actor that reads company websites and returns founder or owner names, a founder email labelled by confidence, shared inboxes, phones, and tech stack.
@@ -430,6 +432,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ### Content & Cross-Posting
 
+![web](image/alg_I.png) [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) - Hosted MCP server for reviewing LinkedIn posts and comments, drafting replies for approval, and scheduling approved posts from a connected workspace.
+
 ![github](image/alg_R.png) [MultiPost-Extension](https://github.com/leaperone/MultiPost-Extension) - Browser extension and RESTful API for one-click content publishing to 10+ social platforms simultaneously without requiring platform API keys.
 
 ![web](image/alg_I.png) [Taplio](https://taplio.com) - AI content generation and scheduling for building a personal brand and generating inbound leads on LinkedIn.
@@ -453,6 +457,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 ![web](image/alg_I.png) [Moab](https://moabcrm.com) - AI sales agents for founders: paste your site, approve drafts by swipe, send from Gmail or LinkedIn.
 
 ![github](image/alg_R.png) [mozg-outreach](https://github.com/DoctorMozg/mozg-outreach) - Self-hosted Claude Agent SDK app that finds client companies from a brief, scores them, cites a source for every field, and drafts emails and LinkedIn messages without sending them.
+
+![github](image/alg_R.png) [ramen-agents](https://github.com/reBuzz-llc/ramen-agents) - Open-source team of AI agents that finds local-business leads from public listings, prices service packages and drafts outreach emails for a person to send.
 
 ![github](image/alg_R.png) [sales-outreach-automation-langgraph](https://github.com/kaymen99/sales-outreach-automation-langgraph) - LangGraph-based AI agent pipeline that automates lead research, qualification, and personalized messaging with HubSpot, Airtable, and Google Sheets integrations.
 
@@ -505,6 +511,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 ![web](image/alg_I.png) [Make](https://www.make.com) - Visual workflow automation platform connecting apps to build marketing and lead-generation pipelines.
 
 ![web](image/alg_I.png) [n8n](https://n8n.io) - Fair-code workflow automation platform with native AI capabilities; fully self-hostable.
+
+![web](image/alg_I.png) [Outscore](https://www.getoutscore.com) - Chrome extension that tracks LinkedIn invitations, acceptances and replies, and adds selected people and their conversations to HubSpot.
 
 ![web](image/alg_I.png) [Pipedream](https://pipedream.com) - Developer-friendly integration platform for event-driven lead routing, enrichment, and API workflows.
 
