@@ -304,6 +304,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![github](image/alg_R.png) [email-sleuth](https://github.com/buyukakyuz/email-sleuth) - CLI tool that discovers and verifies professional email addresses from a person's name and company domain.
 
+![web](image/alg_I.png) [email-validation.org](https://email-validation.org) - Bulk and API email verification for existing lead lists, with catch-all and disposable flags and a remote MCP server for AI agents.
+
 ![web](image/alg_I.png) [FindMeMail](https://findmemail.io) - Plain-English search across 32k+ companies for verified founder and decision-maker emails.
 
 ![web](image/alg_I.png) [Founder Email Finder](https://apify.com/intropi/company-contacts-tech-lookup) - Apify actor that reads company websites and returns founder or owner names, a founder email labelled by confidence, shared inboxes, phones, and tech stack.
