@@ -530,6 +530,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Copy.ai](https://copy.ai) - GTM AI platform for generating on-brand sales and marketing copy at scale using configurable automated workflows.
 
+![web](image/alg_I.png) [Cotton](https://www.heycotton.app/) - Chrome extension AI assistant that drafts Gmail replies and follow-ups, fills in forms, and builds docs, lists and decks with sources.
+
 ![web](image/alg_I.png) [HeyGen](https://www.heygen.com) - AI video generation with avatars for personalized video messages at scale.
 
 ![web](image/alg_I.png) [Jasper](https://jasper.ai) - Enterprise AI writer for producing marketing content with brand voice controls, templates, and team collaboration.
