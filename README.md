@@ -448,6 +448,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Artisan](https://artisan.co) - AI digital worker "Ava" that runs outbound end to end: sourcing, enrichment, writing, sending, and replying.
 
+![web](image/alg_I.png) [FirstSales](https://firstsales.io) - AI SDR for cold email that finds and verifies leads, drafts each email for human review, then sends and follows up.
+
 ![github](image/alg_R.png) [harvey](https://github.com/ethanplusai/harvey) - Autonomous Python-based sales agent built on Claude Code that scrapes prospects, writes email sequences, deploys via the Instantly API, classifies replies, and auto-responds.
 
 ![web](image/alg_I.png) [Leadpoet](https://leadpoet.com) - Finds B2B companies that match an ICP and show a current buying signal, adds decision-maker contacts, and drafts email and LinkedIn outreach that is approved before it sends.
