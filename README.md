@@ -272,6 +272,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Cognism](https://cognism.com) - GDPR-compliant B2B database with verified emails and mobile numbers, strong on EMEA coverage.
 
+![github](image/alg_R.png) [Firmable API GTM Starter Kit](https://github.com/Firmable/firmable-api-gtm-starter-kit) - 32 runnable Python and TypeScript recipes for the Firmable B2B company and people data API: company lookups, people enrichment, yes/no decisions and tech intelligence.
+
 ![web](image/alg_I.png) [FullEnrich](https://fullenrich.com) - Waterfall enrichment across 20+ premium data providers with real-time email verification.
 
 ![web](image/alg_I.png) [Kaspr](https://kaspr.io) - GDPR-compliant LinkedIn profile enrichment: work emails, phone numbers, and company data.
