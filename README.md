@@ -542,6 +542,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ### Product-Led & Revenue Intelligence
 
+![web](image/alg_I.png) [A7s Analytics (A7s.ai)](https://a7s.ai) - Web and AI traffic analytics with conversion funnels, payment revenue attribution for Stripe, Creem, Waffo, and Dodo Payments, and a remote OAuth MCP server for AI agents.
+
 ![github](image/alg_R.png) [Beton Inspector](https://github.com/getbeton/inspector) - Open-source revenue intelligence that scores accounts from product-usage data and CRM signals, then routes the warmest leads to sales. Self-hostable; an open-source alternative to Pocus and Common Room.
 
 ![web](image/alg_I.png) [Common Room](https://www.commonroom.io) - Tracks buyer signals across communities (Slack, Discord, GitHub, forums, social) and prioritizes the accounts to contact.
