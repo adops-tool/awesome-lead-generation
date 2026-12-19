@@ -130,6 +130,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [PitchBook](https://pitchbook.com) - Private-market data on companies, deals, and funding for prospect research.
 
+![web](image/alg_I.png) [Real Data](https://realdatahq.com) - Tech stack API and CSV lists of companies using a given technology, plus monthly data on sites that added or dropped a tool.
+
 ![web](image/alg_I.png) [Remote Jobs Scraper](https://apify.com/tinyrex/remote-jobs-scraper) - Apify Actor (by me) that merges remote job posts from six boards (Himalayas, Remote OK, We Work Remotely and others) into one deduplicated list with company, skills and salary per job.
 
 ![web](image/alg_I.png) [RestoSignals](https://restosignals.com) - US restaurants and bars 1-6 months before they open, fused from liquor-license, food-permit and new-business filings and scored 0-100, with owner contact, a REST API and an MCP server.
