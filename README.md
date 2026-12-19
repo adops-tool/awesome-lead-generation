@@ -90,6 +90,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Distill Web Monitor](https://distill.io) - Browser-based page monitoring with email, SMS, and push alerts when selected content changes.
 
+![web](image/alg_I.png) [igtrackr](https://igtrackr.com) - Analyzes public Instagram accounts, reporting recent follows and engagement rate, with daily snapshots and email alerts on the paid Pro plan.
+
 ### Intent Data & Website Visitor ID
 
 ![web](image/alg_I.png) [6sense](https://6sense.com) - AI-driven B2B intent data that predicts which accounts are in-market for your solution.
