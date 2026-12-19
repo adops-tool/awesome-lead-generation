@@ -490,6 +490,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Gong](https://www.gong.io) - Revenue intelligence platform that records and analyzes sales calls to surface deal insights and coaching.
 
+![web](image/alg_I.png) [LookupDock](https://lookupdock.com) - Screens US phone lists for covered state Do Not Call matches, known TCPA litigators, line type and carrier before outbound calls, by CSV upload, API or MCP.
+
 ![web](image/alg_I.png) [Otter.ai](https://otter.ai) - Real-time transcription and meeting summaries with a searchable conversation history.
 
 ![web](image/alg_I.png) [Retell AI](https://retellai.com) - Developer platform for building low-latency, customizable AI voice agents for calls, SMS, and web.
