@@ -466,6 +466,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Moab](https://moabcrm.com) - AI sales agents for founders: paste your site, approve drafts by swipe, send from Gmail or LinkedIn.
 
+![web](image/alg_I.png) [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for phone answering, inbox triage, meeting follow-through, weekly reporting, and site watch with human sign-off.
+
 ![github](image/alg_R.png) [mozg-outreach](https://github.com/DoctorMozg/mozg-outreach) - Self-hosted Claude Agent SDK app that finds client companies from a brief, scores them, cites a source for every field, and drafts emails and LinkedIn messages without sending them.
 
 ![github](image/alg_R.png) [ramen-agents](https://github.com/reBuzz-llc/ramen-agents) - Open-source team of AI agents that finds local-business leads from public listings, prices service packages and drafts outreach emails for a person to send.
