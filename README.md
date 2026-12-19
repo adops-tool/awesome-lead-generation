@@ -480,6 +480,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![github](image/alg_R.png) [signal-prospecting-kit](https://github.com/julienamorgan/signal-prospecting-kit) - Six-skill Claude Code toolkit that detects buying signals for a defined ICP, identifies prospect companies exhibiting those signals, and generates personalized cold email and LinkedIn outreach drafts.
 
+![web](image/alg_I.png) [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote MCP server to find ICP leads and draft LinkedIn and email outbound, with optional per-message approval.
+
 ![web](image/alg_I.png) [Vendo AI](https://vendo-ai.com) - AI SDR that watches hiring, funding, leadership and tech-stack signals, finds the decision-maker at each company, and drafts email and LinkedIn outreach that you review before launch.
 
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
