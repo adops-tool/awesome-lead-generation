@@ -398,6 +398,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [mail-tester](https://www.mail-tester.com) - Free spam-score test for outgoing emails, checking SPF/DKIM/DMARC and content.
 
+![web](image/alg_I.png) [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free browser-side SPF/DKIM/DMARC bulk-sender auditor via Cloudflare DoH and 120-phrase cold email spam-trigger & readability grader.
+
 ![web](image/alg_I.png) [Warmup Inbox](https://warmupinbox.com) - Automated warm-up network that improves deliverability of cold-sending domains and inboxes.
 
 ### Self-Hosted & Open Source
