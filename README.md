@@ -520,6 +520,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Chatwoot](https://www.chatwoot.com) - Open-source omnichannel customer engagement suite (live chat, email, social) for lead conversations.
 
+![web](image/alg_I.png) [CRMforAgents](https://crmforagents.ai) - AI-native CRM built for AI agents, with per-agent keys and permissions, approval for risky changes, an activity log with undo, an MCP server and a REST API.
+
 ![github](image/alg_R.png) [django-crm](https://github.com/DjangoCRM/django-crm) - Self-hosted Django/Python CRM covering lead and deal tracking, task management, a built-in SMTP/IMAP email client, campaign automation, and analytics across 22+ languages.
 
 ![web](image/alg_I.png) [HubSpot](https://www.hubspot.com) - CRM platform with marketing, sales, and service hubs, lead scoring, and automation.
