@@ -106,6 +106,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Leadfeeder](https://www.leadfeeder.com) - Website visitor identification showing which companies browse your site and which pages they view.
 
+![web](image/alg_I.png) [Wildcard](https://trywildcard.ai) - Identifies the humans and the buyers behind AI agents visiting a B2B website, and links detected AI agents to the person who sent them.
+
 ### Funding, Hiring & Technographic Signals
 
 ![web](image/alg_I.png) [Ashby Jobs Scraper](https://apify.com/publicrecords/ashby-jobs-scraper) - New job postings from any Ashby job board since a date or window (24h, 7d, 30d) (Apify Actor, API + MCP).
