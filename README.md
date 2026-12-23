@@ -342,6 +342,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Voila Norbert](https://www.voilanorbert.com) - Email finder and verifier with LinkedIn profile extraction, enrichment, and sequences.
 
+![web](image/alg_I.png) [Website Email Extractor](https://apify.com/mcpkit/website-contact-scraper) - Apify actor that reads company websites and returns the emails, phone numbers and social profiles they publish, one row per domain.
+
 ![web](image/alg_I.png) [ZeroBounce](https://zerobounce.com) - Email validation and verification API with deliverability scoring and enrichment.
 
 ### LinkedIn & People Data (Open Source)
