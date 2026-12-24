@@ -124,6 +124,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Datanyze](https://www.datanyze.com) - Technographic data on which technologies companies use, for ICP filtering.
 
+![web](image/alg_I.png) [FundedThisWeek](https://fundedthisweek.com) - Daily U.S. SEC EDGAR Form D operating startup funding signals with pooled fund noise stripped, verified company domains, capital deltas, and open ATS roles.
+
 ![web](image/alg_I.png) [Google Jobs Scraper](https://apify.com/johnvc/google-jobs-scraper) - Apify actor that scrapes Google Jobs results by title, location, country and language and returns each job's employer, description, posting age and apply links as JSON.
 
 ![web](image/alg_I.png) [GrowthList](https://growthlist.co) - Weekly-updated lists of recently funded startups with verified founder contacts.
