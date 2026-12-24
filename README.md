@@ -70,9 +70,13 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [OpenSparta](https://opensparta.com/en) - Telegram marketing workspace with an AI-powered Lead Radar that monitors communities for buying requests and ranks matches with original-message evidence.
 
+![web](image/alg_I.png) [RedCopilot](https://redcopilot.certifiedkarma.com/) - AI chat and hosted MCP server over recent Reddit data for audience research, with trending posts, keyword thread search and subreddit activity.
+
 ![web](image/alg_I.png) [ReddRadar](https://reddradar.com) - Monitors subreddits for high-intent threads, scores how well each fits your product, and drafts replies for approval.
 
 ![github](image/alg_R.png) [Scweet](https://github.com/Altimis/Scweet) - Python library for scraping tweets, profiles, followers, and following lists from Twitter/X without an API key.
+
+![web](image/alg_I.png) [SideChime](https://sidechime.tech/) - Uses AI to find relevant social conversations and draft replies for review.
 
 ![web](image/alg_I.png) [Syften](https://syften.com) - Keyword monitoring across Slack communities, Discourse forums, Reddit, and other platforms in real time.
 
@@ -106,6 +110,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Leadfeeder](https://www.leadfeeder.com) - Website visitor identification showing which companies browse your site and which pages they view.
 
+![web](image/alg_I.png) [Wildcard](https://trywildcard.ai) - Identifies the humans and the buyers behind AI agents visiting a B2B website, and links detected AI agents to the person who sent them.
+
 ### Funding, Hiring & Technographic Signals
 
 ![web](image/alg_I.png) [Ashby Jobs Scraper](https://apify.com/publicrecords/ashby-jobs-scraper) - New job postings from any Ashby job board since a date or window (24h, 7d, 30d) (Apify Actor, API + MCP).
@@ -132,6 +138,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [MentionFox](https://mentionfox.com/funding/week) - Weekly list of US companies that just filed new SEC Form D raises, with the people each filing names.
 
+![web](image/alg_I.png) [Nordic Tech Roles](https://hiring.marginnotes.me/nordic-tech/) - Weekly list of employers in Sweden, Norway, Denmark and Finland with open tech roles on their own career pages, with recruitment agencies removed.
+
 ![web](image/alg_I.png) [PitchBook](https://pitchbook.com) - Private-market data on companies, deals, and funding for prospect research.
 
 ![web](image/alg_I.png) [Real Data](https://realdatahq.com) - Tech stack API and CSV lists of companies using a given technology, plus monthly data on sites that added or dropped a tool.
@@ -139,6 +147,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 ![web](image/alg_I.png) [Remote Jobs Scraper](https://apify.com/tinyrex/remote-jobs-scraper) - Apify Actor (by me) that merges remote job posts from six boards (Himalayas, Remote OK, We Work Remotely and others) into one deduplicated list with company, skills and salary per job.
 
 ![web](image/alg_I.png) [RestoSignals](https://restosignals.com) - US restaurants and bars 1-6 months before they open, fused from liquor-license, food-permit and new-business filings and scored 0-100, with owner contact, a REST API and an MCP server.
+
+![web](image/alg_I.png) [Save This Lead](https://savethislead.com) - Chrome extension that saves the company behind a social post, job ad or funding article as a lead, with the source link and a note, into one searchable list.
 
 ![web](image/alg_I.png) [Sell to State](https://www.selltostate.com) - Government tenders and contract awards from 73 countries as buying signals, with public buyers, winning suppliers, an API and an MCP server.
 
@@ -278,6 +288,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Cognism](https://cognism.com) - GDPR-compliant B2B database with verified emails and mobile numbers, strong on EMEA coverage.
 
+![web](image/alg_I.png) [County X-Dates](https://countyxdates.com) - Lists of U.S. businesses with the day each commercial insurance policy ends and the current insurer, with a call plan per row and a hosted MCP server for AI agents.
+
 ![github](image/alg_R.png) [Firmable API GTM Starter Kit](https://github.com/Firmable/firmable-api-gtm-starter-kit) - 32 runnable Python and TypeScript recipes for the Firmable B2B company and people data API: company lookups, people enrichment, yes/no decisions and tech intelligence.
 
 ![web](image/alg_I.png) [FullEnrich](https://fullenrich.com) - Waterfall enrichment across 20+ premium data providers with real-time email verification.
@@ -400,6 +412,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [mail-tester](https://www.mail-tester.com) - Free spam-score test for outgoing emails, checking SPF/DKIM/DMARC and content.
 
+![web](image/alg_I.png) [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free browser-side SPF, DKIM, DMARC, and BIMI DNS checker with a recursive SPF 10-lookup counter, DKIM key checks across 12+ selectors, and 2026 Google/Yahoo/Microsoft bulk-sender rule checks via Cloudflare DoH, no login required.
+
 ![web](image/alg_I.png) [Warmup Inbox](https://warmupinbox.com) - Automated warm-up network that improves deliverability of cold-sending domains and inboxes.
 
 ### Self-Hosted & Open Source
@@ -449,6 +463,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 ![github](image/alg_R.png) [MultiPost-Extension](https://github.com/leaperone/MultiPost-Extension) - Browser extension and RESTful API for one-click content publishing to 10+ social platforms simultaneously without requiring platform API keys.
 
 ![web](image/alg_I.png) [Taplio](https://taplio.com) - AI content generation and scheduling for building a personal brand and generating inbound leads on LinkedIn.
+
+![web](image/alg_I.png) [BulkPublish](https://www.bulkpublish.com/integrations/mcp-server/) - Hosted MCP server for drafting, scheduling, and publishing social media posts and reading analytics across 15 social platforms, with OAuth sign-in.
 
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
 
@@ -521,6 +537,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 *Tools and platforms for tracking leads, automating workflows, and connecting your whole growth stack.*
 
 ![web](image/alg_I.png) [Chatwoot](https://www.chatwoot.com) - Open-source omnichannel customer engagement suite (live chat, email, social) for lead conversations.
+
+![web](image/alg_I.png) [CRMforAgents](https://crmforagents.ai) - AI-native CRM built for AI agents, with per-agent keys and permissions, approval for risky changes, an activity log with undo, an MCP server and a REST API.
 
 ![github](image/alg_R.png) [django-crm](https://github.com/DjangoCRM/django-crm) - Self-hosted Django/Python CRM covering lead and deal tracking, task management, a built-in SMTP/IMAP email client, campaign automation, and analytics across 22+ languages.
 
