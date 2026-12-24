@@ -418,7 +418,7 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [mail-tester](https://www.mail-tester.com) - Free spam-score test for outgoing emails, checking SPF/DKIM/DMARC and content.
 
-![web](image/alg_I.png) [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free browser-side SPF, DKIM, DMARC, and BIMI DNS checker with a recursive SPF 10-lookup counter, DKIM key checks across 12+ selectors, and 2026 Google/Yahoo/Microsoft bulk-sender rule checks via Cloudflare DoH, no login required.
+![web](image/alg_I.png) [Outbound Index Deliverability Checker](https://www.theoutboundindex.com/guides/email-deliverability-checker) - Free browser-side SPF, DKIM, DMARC, and BIMI DNS checker with SPF look-up counting, DKIM selector checks, and 2026 sender-rule checks, no login.
 
 ![web](image/alg_I.png) [Warmup Inbox](https://warmupinbox.com) - Automated warm-up network that improves deliverability of cold-sending domains and inboxes.
 
@@ -482,7 +482,7 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Artisan](https://artisan.co) - AI digital worker "Ava" that runs outbound end to end: sourcing, enrichment, writing, sending, and replying.
 
-![web](image/alg_I.png) [Autotouch AI](https://www.autotouch.ai) - AI sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio and HubSpot sync, and a hosted MCP server.
+![web](image/alg_I.png) [Autotouch AI](https://www.autotouch.ai) - AI sales engagement platform with Research Tables, verified contact waterfall enrichment, multichannel sequences, a 6-line parallel dialer, and a hosted MCP server.
 
 ![web](image/alg_I.png) [FirstSales](https://firstsales.io) - AI SDR for cold email that finds and verifies leads, drafts each email for human review, then sends and follows up.
 
@@ -505,8 +505,6 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 ![web](image/alg_I.png) [SellScale](https://sellscale.com) - AI platform for scaling outbound with automated prospecting and multichannel engagement.
 
 ![github](image/alg_R.png) [signal-prospecting-kit](https://github.com/julienamorgan/signal-prospecting-kit) - Six-skill Claude Code toolkit that detects buying signals for a defined ICP, identifies prospect companies exhibiting those signals, and generates personalized cold email and LinkedIn outreach drafts.
-
-![web](image/alg_I.png) [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote MCP server to find ICP leads and draft LinkedIn and email outbound, with optional per-message approval.
 
 ![web](image/alg_I.png) [Vendo AI](https://vendo-ai.com) - AI SDR that watches hiring, funding, leadership and tech-stack signals, finds the decision-maker at each company, and drafts email and LinkedIn outreach that you review before launch.
 
