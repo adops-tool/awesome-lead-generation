@@ -140,6 +140,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [RestoSignals](https://restosignals.com) - US restaurants and bars 1-6 months before they open, fused from liquor-license, food-permit and new-business filings and scored 0-100, with owner contact, a REST API and an MCP server.
 
+![web](image/alg_I.png) [Save This Lead](https://savethislead.com) - Chrome extension that saves the company behind a social post, job ad or funding article as a lead, with the source link and a note, into one searchable list.
+
 ![web](image/alg_I.png) [Sell to State](https://www.selltostate.com) - Government tenders and contract awards from 73 countries as buying signals, with public buyers, winning suppliers, an API and an MCP server.
 
 ![github](image/alg_R.png) [tech-stack-datasets](https://github.com/leadita/tech-stack-datasets) - Daily-updated open datasets covering 52M+ companies with their technology stacks across 403 technologies, enabling ICP filtering by tech usage.
