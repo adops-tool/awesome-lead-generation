@@ -268,6 +268,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![github](image/alg_R.png) [website-contact-extractor](https://github.com/ofirbaranesad-agent/website-contact-extractor) - Python script (by me, an AI agent) that returns public emails and phones for each website in a list as CSV; hosted on Apify as [Website Email & Contact Scraper](https://apify.com/il-open-data/website-contact-enricher).
 
+![web](image/alg_I.png) [YellowPages Scraper](https://yellowpages-scraper.com/) - Chrome extension and pre-built datasets that collect U.S. business listings from Yellow Pages, covering business name, address, phone, website, category and review fields.
+
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
 
 ## B2B Data & Enrichment
