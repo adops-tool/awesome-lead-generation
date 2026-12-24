@@ -138,6 +138,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [MentionFox](https://mentionfox.com/funding/week) - Weekly list of US companies that just filed new SEC Form D raises, with the people each filing names.
 
+![web](image/alg_I.png) [Nordic Tech Roles](https://hiring.marginnotes.me/nordic-tech/) - Weekly list of employers in Sweden, Norway, Denmark and Finland with open tech roles on their own career pages, with recruitment agencies removed.
+
 ![web](image/alg_I.png) [PitchBook](https://pitchbook.com) - Private-market data on companies, deals, and funding for prospect research.
 
 ![web](image/alg_I.png) [Real Data](https://realdatahq.com) - Tech stack API and CSV lists of companies using a given technology, plus monthly data on sites that added or dropped a tool.
