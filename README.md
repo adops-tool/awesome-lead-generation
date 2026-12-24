@@ -272,7 +272,6 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Shopify & WooCommerce Store Leads Scraper](https://apify.com/daftipul_studio/shopify-woocommerce-store-leads-live) - Apify Actor (by me) that finds live Shopify and WooCommerce stores by niche keyword, or checks a domain list, and returns each store's public emails, phones, social links and installed apps.
 
-
 ![web](image/alg_I.png) [YellowPages Scraper](https://yellowpages-scraper.com/) - Chrome extension and pre-built datasets that collect U.S. business listings from Yellow Pages, covering business name, address, phone, website, category and review fields.
 
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
