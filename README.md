@@ -348,6 +348,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [RocketReach](https://rocketreach.co) - People and company lookup with verified emails, direct dials, and social profiles.
 
+![web](image/alg_I.png) [Scrapevia](https://scrapevia.com) - Collects public Instagram accounts from a profile's followers, following or post commenters, finds the email each one lists, and checks whether the mailbox exists.
+
 ![web](image/alg_I.png) [Snov.io](https://snov.io) - Email finder and verifier combined with drip campaigns and a lightweight CRM.
 
 ![web](image/alg_I.png) [Tell](https://usetell.dev) - Finds and verifies a work email from a name and company domain, reads the company site for buying signals and writes a first line, by app, API or MCP.
