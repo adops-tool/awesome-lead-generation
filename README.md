@@ -536,6 +536,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Pipedrive](https://www.pipedrive.com) - Sales-focused CRM with visual pipeline management and activity-based automation.
 
+![web](image/alg_I.png) [SAGARIS](https://www.sagaris.ai) - AI CRM with a built-in parallel dialer, unified email and SMS inbox, approval gates and an audit trail.
+
 ![web](image/alg_I.png) [Twenty](https://twenty.com) - Open-source CRM designed to track leads, customer interactions, and sales pipelines efficiently.
 
 ![web](image/alg_I.png) [Zapier](https://zapier.com) - No-code automation connecting thousands of apps for lead routing, enrichment, and notifications.
