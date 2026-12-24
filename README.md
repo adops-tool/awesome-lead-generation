@@ -452,6 +452,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Taplio](https://taplio.com) - AI content generation and scheduling for building a personal brand and generating inbound leads on LinkedIn.
 
+![web](image/alg_I.png) [BulkPublish](https://www.bulkpublish.com/integrations/mcp-server/) - Hosted MCP server for drafting, scheduling, and publishing social media posts and reading analytics across 15 social platforms, with OAuth sign-in.
+
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
 
 ## AI SDRs & Autonomous Agents
