@@ -242,6 +242,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [LeadRadar](https://leadradar.pro) - Windows desktop app that exports Google Maps business listings (name, phone, website, address, rating, emails found on the business's own site) to CSV. 20 leads free, then a one-time license.
 
+![web](image/alg_I.png) [LeadsDaddy](https://www.leads-daddy.com) - AI writes Google Maps searches in each target country's language and returns the distributors, wholesalers and importers that could buy a product, with emails and phones from their own websites.
+
 ![web](image/alg_I.png) [LeadTrapper](https://useleadtrapper.com/google-maps-scraper/) - Windows app that collects phone numbers, websites and emails from Google Maps listings.
 
 ![web](image/alg_I.png) [ScrapingRabbit Google Maps API](https://scrapingrabbit.com/apis/google-maps-business-search) - REST API and MCP server that searches Google Maps for local businesses (rating, phone, website) with separate endpoints for place details, reviews and photos, all as JSON.
