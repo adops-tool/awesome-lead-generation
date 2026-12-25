@@ -86,6 +86,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![github](image/alg_R.png) [URS](https://github.com/JosephLai241/URS) - Universal Reddit Scraper for archiving subreddits, comment threads, and redditor data via the PRAW API.
 
+![web](image/alg_I.png) [Verpeak](https://verpeak.com) - Tracks AI search citations across Reddit, Hacker News, YouTube, and review sites to surface buyer-intent threads with draft replies, also accessible over a read-only Remote MCP server.
+
 ### Web & Site Change Monitoring
 
 ![web](image/alg_I.png) [Google Ads Transparency Scraper](https://apify.com/publicrecords/google-ads-transparency-scraper) - Google ads a competitor runs, from the Ads Transparency Center, with first and last shown dates (Apify Actor, API + MCP).
