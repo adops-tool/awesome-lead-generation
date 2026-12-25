@@ -248,6 +248,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [GMapsScraper AI](https://gmapsscraper.io) - Chrome extension, REST API, and MCP server that extracts Google Maps business leads (names, phones, emails, ratings). Freemium.
 
+![web](image/alg_I.png) [InsightSocial](https://www.insightsocial.app/scraper/google-maps-phone-number-extractor) - Chrome extension and MCP server that exports the businesses in a Google Maps search with phone, website, address and rating, and reads emails from their websites.
+
 ![web](image/alg_I.png) [LeadMerlin](https://leadmerlin.com) - API, dashboard and agent skill that searches Google Maps by trade and city and returns each business with owner name, checked emails and website tech stack.
 
 ![web](image/alg_I.png) [LeadRadar](https://leadradar.pro) - Windows desktop app that exports Google Maps business listings (name, phone, website, address, rating, emails found on the business's own site) to CSV. 20 leads free, then a one-time license.
