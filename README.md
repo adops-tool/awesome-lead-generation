@@ -406,6 +406,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Smartlead](https://smartlead.ai) - Cold email infrastructure focused on deliverability, multi-inbox rotation, and API-first workflow automation.
 
+![web](image/alg_I.png) [Swift Outbox](https://swiftoutbox.com) - Reads each lead's website, writes a separate cold email for every lead, and sends from the user's own mailboxes with built-in warm-up.
+
 ![web](image/alg_I.png) [Woodpecker](https://woodpecker.co) - Cold email tool focused on deliverability, reply detection, and agency workflows.
 
 ### Deliverability & Inbox Warm-up
