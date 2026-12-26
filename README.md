@@ -324,6 +324,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ### Email Discovery & Verification
 
+![web](image/alg_I.png) [Autentify Verify](https://autentify.io) - Email verification for single addresses and CSV lists, plus an HTTP API, with catch-all and disposable flags.
+
 ![github](image/alg_R.png) [check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) - Rust library with an HTTP backend that verifies whether an email address exists by checking DNS and SMTP without sending a message.
 
 ![web](image/alg_I.png) [Dropcontact](https://dropcontact.com) - GDPR-compliant email finder and list cleaner that never stores personal data.
