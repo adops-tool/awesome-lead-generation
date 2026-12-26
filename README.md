@@ -394,6 +394,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Outreach](https://outreach.io) - Enterprise sales engagement platform with sequences, deal management, forecasting, and coaching.
 
+![web](image/alg_I.png) [Outreach2day](https://outreach2day.com) - Cold email mailboxes on your own domains with DNS setup, warmup, email and LinkedIn sequences, and a hosted MCP server for AI agents.
+
 ![web](image/alg_I.png) [Overloop](https://overloop.com) - All-in-one prospecting suite combining a lead database, multichannel sequences, and deliverability tools.
 
 ![web](image/alg_I.png) [QuickMail](https://quickmail.com) - Cold email and outreach automation for agencies and sales teams.
