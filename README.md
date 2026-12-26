@@ -504,6 +504,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [SellScale](https://sellscale.com) - AI platform for scaling outbound with automated prospecting and multichannel engagement.
 
+![web](image/alg_I.png) [Shamaon](https://shamaon.com) - Connector for Claude that finds B2B leads with a dated, sourced buying signal, grades them, and keeps the outreach plan and pipeline.
+
 ![github](image/alg_R.png) [signal-prospecting-kit](https://github.com/julienamorgan/signal-prospecting-kit) - Six-skill Claude Code toolkit that detects buying signals for a defined ICP, identifies prospect companies exhibiting those signals, and generates personalized cold email and LinkedIn outreach drafts.
 
 ![web](image/alg_I.png) [Vendo AI](https://vendo-ai.com) - AI SDR that watches hiring, funding, leadership and tech-stack signals, finds the decision-maker at each company, and drafts email and LinkedIn outreach that you review before launch.
