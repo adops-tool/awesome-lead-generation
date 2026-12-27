@@ -324,6 +324,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [SignalHire](https://signalhire.com) - People-data platform with emails, phone numbers, and job-change alerts for prospects.
 
+![web](image/alg_I.png) [Skael API](https://api.skael.de/en/) - REST API and remote MCP server that builds B2B lead lists from Google Maps, company websites and job boards, with email finding and email verification.
+
 ![web](image/alg_I.png) [Skrapp](https://skrapp.io) - LinkedIn-focused email finder with Chrome extensions for LinkedIn and Sales Navigator.
 
 ![web](image/alg_I.png) [UpLead](https://uplead.com) - B2B contact database with real-time email verification plus intent and technographic filters.
