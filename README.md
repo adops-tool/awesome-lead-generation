@@ -272,6 +272,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Serper](https://serper.dev) - Fast, low-cost Google Search API for programmatic SERP data.
 
+![web](image/alg_I.png) [SerpWiz](https://serpwiz.com) - Google Search and Google Maps API and remote MCP server that returns live results as JSON, up to 200 places per Maps query with phone, website, address and reviews.
+
 ![web](image/alg_I.png) [VOYGR Local Business Leads](https://voygr.tech/prospecting/) - Web app, API and ChatGPT and Claude plugins: pick a business type and a US city, get each business with the owner's name, email, phone and 100+ other attributes.
 
 ![web](image/alg_I.png) [Website Contact Extractor](https://apify.com/pennydata/website-contact-extractor) - Apify actor that finds the contact page and contact form of each website in a list and returns its emails, phones, and social links as structured data.
