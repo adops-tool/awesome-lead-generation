@@ -56,6 +56,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Buska](https://buska.io) - Mention monitoring with sentiment analysis across social media and community platforms.
 
+![web](image/alg_I.png) [Distrarc](https://distrarc.com) - Finds public posts on Reddit, Hacker News, GitHub, Stack Exchange, Bluesky, and YouTube where people ask for a product like yours, ranks them with AI, and drafts replies for approval.
+
 ![web](image/alg_I.png) [F5Bot](https://f5bot.com) - Free keyword alert service for Reddit, Hacker News, and Lemmy.
 
 ![web](image/alg_I.png) [Google Alerts](https://www.google.com/alerts) - Free email alerts whenever new web results match your keywords or brand.
