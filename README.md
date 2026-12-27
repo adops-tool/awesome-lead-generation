@@ -66,6 +66,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Leado](https://leado.co) - Monitors subreddits for high-intent leads and drafts personalized replies automatically.
 
+![web](image/alg_I.png) [MaxGrowth](https://maxgrowth.ai/en/services/reddit-community-marketing.html) - Managed Reddit community marketing, social listening, and AI search brand visibility monitoring for global B2B and consumer brands.
+
 ![web](image/alg_I.png) [Mention](https://mention.com) - Real-time media monitoring across social networks, news sites, blogs, and forums.
 
 ![web](image/alg_I.png) [OpenSparta](https://opensparta.com/en) - Telegram marketing workspace with an AI-powered Lead Radar that monitors communities for buying requests and ranks matches with original-message evidence.
