@@ -82,6 +82,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [SideChime](https://sidechime.tech/) - Uses AI to find relevant social conversations and draft replies for review.
 
+![web](image/alg_I.png) [Spotter](https://meetspotter.com) - Finds posts on Hacker News, Bluesky, Lemmy and Discourse forums asking for a product like yours, scores buying intent and drafts a reply to post yourself.
+
 ![web](image/alg_I.png) [Syften](https://syften.com) - Keyword monitoring across Slack communities, Discourse forums, Reddit, and other platforms in real time.
 
 ![github](image/alg_R.png) [twikit](https://github.com/d60/twikit) - Async Python client for Twitter's internal API enabling tweet search, profile scraping, and timeline access without paid credentials.
