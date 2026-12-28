@@ -138,6 +138,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Dealroom Scraper](https://apify.com/getascraper/dealroom-scraper) - Apify Actor (by me) that returns Dealroom startup, unicorn and investor profiles with valuation bands, funding rounds, cap tables and new-unicorn tracking, filtered by country, sector or tier.
 
+![web](image/alg_I.png) [FormD Pulse](https://formd-pulse-daily.vercel.app/) - Daily email brief of new SEC Form D and Form D/A filings that separates operating companies from pooled funds.
+
 ![web](image/alg_I.png) [Google Jobs Scraper](https://apify.com/johnvc/google-jobs-scraper) - Apify actor that scrapes Google Jobs results by title, location, country and language and returns each job's employer, description, posting age and apply links as JSON.
 
 ![web](image/alg_I.png) [GrowthList](https://growthlist.co) - Weekly-updated lists of recently funded startups with verified founder contacts.
