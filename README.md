@@ -396,6 +396,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ### Sending & Sequencing Platforms
 
+![web](image/alg_I.png) [Bulko](https://bulko.io) - Cold email campaign platform with included sending infrastructure, follow-up sequences, a reply inbox, and bulk email verification.
+
 ![web](image/alg_I.png) [Drip Send](https://www.yuzool.com/apps/dripsend.html) - Native Mac app that sends personal one-to-one emails and paced follow-ups from your own mailbox, stopping follow-ups when a contact replies.
 
 ![web](image/alg_I.png) [Instantly](https://instantly.ai) - Cold email platform with unlimited sending accounts and AI-powered warm-up to maintain inbox placement.
