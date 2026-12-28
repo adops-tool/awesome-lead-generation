@@ -342,6 +342,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Dropcontact](https://dropcontact.com) - GDPR-compliant email finder and list cleaner that never stores personal data.
 
+![github](image/alg_R.png) [easyleadcloud-mx-check](https://github.com/zestifym1771-sketch/easyleadcloud-mx-check) - Zero-dependency Node.js CLI and MCP server that verifies live DNS MX, SPF, and DMARC records via DNS-over-HTTPS before outbound campaigns.
+
 ![github](image/alg_R.png) [email-sleuth](https://github.com/buyukakyuz/email-sleuth) - CLI tool that discovers and verifies professional email addresses from a person's name and company domain.
 
 ![web](image/alg_I.png) [email-validation.org](https://email-validation.org) - Bulk and API email verification for existing lead lists, with catch-all and disposable flags and a remote MCP server for AI agents.
