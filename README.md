@@ -166,6 +166,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [OhSpotted](https://www.ohspotted.com) - Follows public LinkedIn company pages and job posts, reads them once a day and reports the changes it detects as signals, with an API and an MCP server.
 
+![web](image/alg_I.png) [Website Tech Stack Detector](https://apify.com/mcpkit/tech-stack-detector) - Apify actor that detects the CMS, ecommerce platform and other technologies of each website in a domain list, plus the company's email provider from DNS.
+
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
 
 ## Web Scraping & Data Extraction
