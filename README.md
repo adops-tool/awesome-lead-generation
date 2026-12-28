@@ -572,7 +572,7 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [HubSpot](https://www.hubspot.com) - CRM platform with marketing, sales, and service hubs, lead scoring, and automation.
 
-![web](image/alg_I.png) [InboundGate](https://leadintent.app.mintapis.com) - Webhook that scores form leads for ICP fit and buying intent with AI, quotes the supporting sentence, and routes them to sales, review, or nurture.
+![web](image/alg_I.png) [InboundGate](https://inboundgate.decisionmodels.io) - Webhook that scores form leads for ICP fit and buying intent with AI, quotes the supporting sentence, and routes them to sales, review, or nurture.
 
 ![web](image/alg_I.png) [LinkTrack](https://linktrackapp.com) - Chrome extension and web CRM that saves LinkedIn profiles into a pipeline with notes, follow-up reminders, and CSV/Excel export.
 
