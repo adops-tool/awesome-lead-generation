@@ -88,6 +88,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![github](image/alg_R.png) [twscrape](https://github.com/vladkens/twscrape) - X/Twitter scraper with multi-account pooling that covers search results, user profiles, followers, and tweet metadata.
 
+![web](image/alg_I.png) [UpvotePulse](https://upvotepulse.com/) - Independent read-only Reddit public data API, hosted Streamable HTTP MCP server, and keyword monitoring service with private Atom feeds and signed webhook alerts.
+
 ![github](image/alg_R.png) [URS](https://github.com/JosephLai241/URS) - Universal Reddit Scraper for archiving subreddits, comment threads, and redditor data via the PRAW API.
 
 ![web](image/alg_I.png) [Verpeak](https://verpeak.com) - Tracks AI search citations across Reddit, Hacker News, YouTube, and review sites to surface buyer-intent threads with draft replies, also accessible over a read-only Remote MCP server.
