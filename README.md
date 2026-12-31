@@ -60,6 +60,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [F5Bot](https://f5bot.com) - Free keyword alert service for Reddit, Hacker News, and Lemmy.
 
+![web](image/alg_I.png) [Forge Data YouTube Comments Scraper](https://apify.com/forge-data/youtube-comments-scraper) - Apify Actor (by Forge Data) that collects public YouTube comments and replies from videos, channels or search terms, filters by keyword or question, and returns only new comments on repeat runs.
+
 ![web](image/alg_I.png) [Google Alerts](https://www.google.com/alerts) - Free email alerts whenever new web results match your keywords or brand.
 
 ![web](image/alg_I.png) [GummySearch](https://gummysearch.com) - Audience research tool for Reddit that surfaces communities and high-intent conversations around a topic.
