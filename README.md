@@ -102,6 +102,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [igtrackr](https://igtrackr.com) - Analyzes public Instagram accounts, reporting recent follows and engagement rate, with daily snapshots and email alerts on the paid Pro plan.
 
+![web](image/alg_I.png) [Scoutlio](https://scoutlio.com) - Watches web pages such as competitor pricing and product pages and sends an email, Slack or webhook alert with an AI one-line summary of what changed.
+
 ### Intent Data & Website Visitor ID
 
 ![web](image/alg_I.png) [6sense](https://6sense.com) - AI-driven B2B intent data that predicts which accounts are in-market for your solution.
