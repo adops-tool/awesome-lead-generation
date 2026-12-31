@@ -220,6 +220,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [PhantomBuster](https://phantombuster.com) - Cloud automation tool for scraping data and running sequences of actions on LinkedIn, Instagram, and Google Maps.
 
+![web](image/alg_I.png) [Portproof](https://portproof.org) - Mobile 4G/5G and residential proxy traffic over HTTP and SOCKS5, with an API and an MCP server.
+
 ![web](image/alg_I.png) [twtData](https://twtdata.com) - Exports the followers or following of public X (Twitter) accounts, plus tweets, lists and Spaces, to CSV for prospect lists and audience research.
 
 ![web](image/alg_I.png) [TKMetrics](https://tkmetrics.com) - Compares public TikTok creators by average views and engagement rate, for influencer outreach lists.
