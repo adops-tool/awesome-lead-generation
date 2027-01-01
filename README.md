@@ -252,6 +252,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [Google Maps Places & Reviews API](https://apify.com/suprsonic/google-maps-places-reviews) - Apify Actor that returns the Google Maps places for each search query (name, address, phone, website, rating, coordinates) and each place's reviews, in SerpApi's JSON format.
 
+![web](image/alg_I.png) [Google Maps Scraper with Emails](https://apify.com/datarelay/google-maps-api) - Apify Actor (by me) that returns Google Maps businesses in any area with phone, website, rating and opening hours, plus the emails and social profiles published on each company's website.
+
 ![web](image/alg_I.png) [GMapsScraper AI](https://gmapsscraper.io) - Chrome extension, REST API, and MCP server that extracts Google Maps business leads (names, phones, emails, ratings). Freemium.
 
 ![web](image/alg_I.png) [InsightSocial](https://www.insightsocial.app/scraper/google-maps-phone-number-extractor) - Chrome extension and MCP server that exports the businesses in a Google Maps search with phone, website, address and rating, and reads emails from their websites.
