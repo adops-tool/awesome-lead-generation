@@ -130,6 +130,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [ATS Hiring Signals](https://apify.com/goldenrod_serrano/ats-hiring-signals) - Apify Actor (by me) that scrapes Greenhouse, Lever, Ashby, Workable, SmartRecruiters and Recruitee boards into normalized jobs plus a hiring-signal score per company.
 
+![web](image/alg_I.png) [BD Engine](https://bd-engine-production.up.railway.app/) - Checks public career pages, organizes hiring signals, and prepares recruiter outreach drafts for manual sending.
+
 ![web](image/alg_I.png) [BuiltWith](https://builtwith.com) - Technology profiler showing which tech stack a website runs — filter lead lists by technology.
 
 ![web](image/alg_I.png) [Crunchbase](https://www.crunchbase.com) - Database of companies, funding rounds, and investors; new funding events are buying signals.
