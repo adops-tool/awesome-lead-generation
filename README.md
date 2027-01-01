@@ -166,6 +166,12 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [OhSpotted](https://www.ohspotted.com) - Follows public LinkedIn company pages and job posts, reads them once a day and reports the changes it detects as signals, with an API and an MCP server.
 
+![github](image/alg_R.png) [sec-form-d-funding-radar](https://github.com/kkhomej33-netizen/sec-form-d-funding-radar) - Zero-dependency Python CLI and GitHub Action that monitors public U.S. SEC EDGAR Form D startup funding rounds, filtering out investment funds by amount and exemption.
+
+![github](image/alg_R.png) [ats-hiring-signal-radar](https://github.com/kkhomej33-netizen/ats-hiring-signal-radar) - Zero-dependency Python CLI and GitHub Action that monitors public Greenhouse, Ashby, and Lever job boards for 60+ B2B tech-stack hiring signals with incremental deduplication.
+
+![github](image/alg_R.png) [ecom-tech-stack-detector](https://github.com/kkhomej33-netizen/ecom-tech-stack-detector) - Zero-dependency Python CLI and GitHub Action that identifies Shopify, WooCommerce, Web Pixels 2.0, and 70+ ad pixel and SaaS fingerprints via bounded HTTP streaming.
+
 <img src="image/line-svg-3D444D-alg.svg" /> <!-- -SVG-Line- -->
 
 ## Web Scraping & Data Extraction
