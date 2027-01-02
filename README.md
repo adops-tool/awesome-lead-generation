@@ -244,6 +244,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![github](image/alg_R.png) [g2-scraper](https://github.com/omkarcloud/g2-scraper) - No-code desktop tool that exports G2.com product listings, reviews, ratings, and competitor comparisons to CSV/JSON/Excel for competitive intelligence.
 
+![web](image/alg_I.png) [EasyMapLeads](https://easymapleads.com/) - Finds local businesses by category and location and estimates coverage before exporting contact data.
+
 ![github](image/alg_R.png) [google-maps-reviews-scraper](https://github.com/omkarcloud/google-maps-reviews-scraper) - Extracts structured review data from Google Maps including ratings, text, and reviewer profiles, with language and keyword filters.
 
 ![github](image/alg_R.png) [google-maps-scraper](https://github.com/omkarcloud/google-maps-scraper) - Python tool to extract 50+ data points from Google Maps listings including business emails, phone numbers, and social profiles.
