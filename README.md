@@ -264,6 +264,8 @@ The sections below follow the lead-generation pipeline: **find signals → colle
 
 ![web](image/alg_I.png) [LeadTrapper](https://useleadtrapper.com/google-maps-scraper/) - Windows app that collects phone numbers, websites and emails from Google Maps listings.
 
+![web](image/alg_I.png) [Local Business Lead Finder](https://apify.com/tidyrox/local-business-website-lead-finder) - Apify Actor that finds local businesses by city and category in OpenStreetMap and keeps those with no listed website, a social-only page, or a broken or outdated site, with a 0-100 score.
+
 ![web](image/alg_I.png) [ScrapingRabbit Google Maps API](https://scrapingrabbit.com/apis/google-maps-business-search) - REST API and MCP server that searches Google Maps for local businesses (rating, phone, website) with separate endpoints for place details, reviews and photos, all as JSON.
 
 ![web](image/alg_I.png) [Seeably](https://seeably.ai) - Scans a niche and city across ChatGPT, Gemini, Claude, Perplexity and Google AI Mode and lists the local businesses they don't name, with contact details and CSV export.
